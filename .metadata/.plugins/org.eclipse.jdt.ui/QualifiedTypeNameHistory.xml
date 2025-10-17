@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <qualifiedTypeNameHistroy>
-    <fullyQualifiedTypeName name="javax.swing.JOptionPane"/>
     <fullyQualifiedTypeName name="java.lang.StringIndexOutOfBoundsException"/>
     <fullyQualifiedTypeName name="br.com.escola.model.Pessoa"/>
+    <fullyQualifiedTypeName name="java.sql.PreparedStatement"/>
+    <fullyQualifiedTypeName name="javax.swing.JOptionPane"/>
+    <fullyQualifiedTypeName name="br.com.montadora.model.Veiculo"/>
+    <fullyQualifiedTypeName name="java.sql.SQLException"/>
+    <fullyQualifiedTypeName name="br.com.escolaetec.model.Funcionario"/>
+    <fullyQualifiedTypeName name="br.com.escolaetec.model.Aluno"/>
+    <fullyQualifiedTypeName name="br.com.escolaetec.model.Professor"/>
+    <fullyQualifiedTypeName name="br.com.escolaetec.dao.ProfessorDAO"/>
 </qualifiedTypeNameHistroy>
